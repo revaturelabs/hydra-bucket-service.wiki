@@ -2,7 +2,7 @@
 This service is responsible for managing the buckets. A bucket is a subcategory of a skilltype. For example, buckets in the Java skilltype include OOP, SQL, and JUnit. The bucket bean is as follows:
 
 * Bucket
-  * Integer bucketId;
+  * Integer bucketId
   * String bucketCategory
   * String bucketDescription
   * Boolean isActive
